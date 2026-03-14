@@ -1,0 +1,29 @@
+{
+  "name": "agentmarket",
+  "version": "1.0.0",
+  "description": "**项目名称**: AgentMarket **目标**: 构建一个基于 x402 协议的去中心化数字资源交易市场，实现 Seller Agent 和 Buyer Agent 之间的自主谈判与交易。 **Hackathon 目标**: 在 3 小时内完成 MVP，部署至 Base Sepolia 测试网。",
+  "type": "module",
+  "scripts": {
+    "seller": "tsx seller/server.ts",
+    "buyer": "tsx buyer/client.ts",
+    "buyer:api": "tsx buyer/agentApi.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "inquirer": "^13.3.0",
+    "viem": "^2.47.4"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/inquirer": "^9.0.9",
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

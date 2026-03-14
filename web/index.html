@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgentMarket 控制台</title>
+  <link rel="stylesheet" href="/web/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>AgentMarket 交互控制台</h1>
+    <p class="hint">支持测试账号登录，也支持钱包地址一键注册（需已领取测试币）</p>
+
+    <section class="card">
+      <h2>1) 测试账号登录</h2>
+      <div id="accounts"></div>
+      <form id="loginForm" class="grid">
+        <input id="username" placeholder="用户名" required />
+        <input id="password" placeholder="密码" required />
+        <button type="submit">登录</button>
+      </form>
+      <p id="loginStatus"></p>
+    </section>
+
+    <section class="card">
+      <h2>1.5) 钱包注册 / 登录</h2>
+      <form id="walletRegisterForm" class="grid">
+        <input id="walletAddress" placeholder="0x开头钱包地址" required />
+        <input id="walletDisplayName" placeholder="昵称（可选）" />
+        <button type="submit">注册钱包用户</button>
+      </form>
+      <form id="walletLoginForm" class="grid">
+        <input id="walletLoginAddress" placeholder="已注册钱包地址" required />
+        <div></div>
+        <button type="submit">钱包登录</button>
+      </form>
+      <p id="walletStatus"></p>
+    </section>
+
+    <section class="card">
+      <h2>2) 浏览商品</h2>
+      <button id="loadProductsBtn">加载商品</button>
+      <pre id="productsOutput"></pre>
+    </section>
+
+    <section class="card">
+      <h2>3) Agent 决策</h2>
+      <form id="decideForm" class="grid">
+        <input id="query" placeholder="需求关键词，例如 Icon" required />
+        <input id="budget" type="number" step="0.000001" placeholder="预算 (BTC)" required />
+        <button type="submit">仅决策</button>
+      </form>
+      <pre id="decideOutput"></pre>
+    </section>
+
+    <section class="card">
+      <h2>4) Agent 决策并购买</h2>
+      <form id="buyForm" class="grid">
+        <input id="buyQuery" placeholder="需求关键词，例如 Icon" required />
+        <input id="buyBudget" type="number" step="0.000001" placeholder="预算 (BTC)" required />
+        <button type="submit">决策并购买</button>
+      </form>
+      <pre id="buyOutput"></pre>
+    </section>
+
+    <section class="card">
+      <h2>5) 智能决策演示（一键）</h2>
+      <button id="demoBtn">运行演示场景</button>
+      <pre id="demoOutput"></pre>
+    </section>
+  </main>
+  <script type="module" src="/web/app.js"></script>
+</body>
+</html>
